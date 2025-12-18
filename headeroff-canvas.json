@@ -1,0 +1,195 @@
+{
+    "version": "0.4",
+    "title": "HeaderOff Canvas",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-other",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "6a8134a5",
+            "settings": {
+                "gap": "no",
+                "padding": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "1f5ca51a",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "7cbe0e11",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/elementor.altdesain.com\/clutch\/wp-content\/uploads\/2022\/11\/signature.png",
+                                    "id": 512,
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "image_size": "full",
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "7120767b",
+                            "settings": {
+                                "title": "Adam Smith as CEO Company",
+                                "header_size": "h5",
+                                "align": "center",
+                                "__globals__": {
+                                    "title_color": "globals\/colors?id=accent",
+                                    "typography_typography": "globals\/typography?id=secondary"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "435338eb",
+                            "settings": {
+                                "editor": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tem por incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniamq uis nostrud exercitation ullamco laboris nisi ut aliquip ese fugiat doloremus.",
+                                "align": "center",
+                                "__globals__": {
+                                    "text_color": "globals\/colors?id=text",
+                                    "typography_typography": "globals\/typography?id=text"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "2f92cff1",
+                            "settings": {
+                                "space": {
+                                    "unit": "px",
+                                    "size": 1,
+                                    "sizes": []
+                                },
+                                "_background_background": "classic",
+                                "__globals__": {
+                                    "_background_color": "globals\/colors?id=d5ddc72"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "spacer",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "7398161b",
+                            "settings": {
+                                "ekit_socialmedia_add_icons": [
+                                    {
+                                        "ekit_socialmedia_label": "Facebook",
+                                        "_id": "9b85538",
+                                        "ekit_socialmedia_link": {
+                                            "url": "#",
+                                            "is_external": "",
+                                            "nofollow": "",
+                                            "custom_attributes": ""
+                                        },
+                                        "__globals__": {
+                                            "ekit_socialmedia_icon_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_socialmedia_icon_hover_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_hover_bg_color": "globals\/colors?id=secondary"
+                                        }
+                                    },
+                                    {
+                                        "ekit_socialmedia_icons": {
+                                            "value": "fab fa-twitter",
+                                            "library": "fa-brands"
+                                        },
+                                        "ekit_socialmedia_label": "Twitter",
+                                        "ekit_socialmedia_link": {
+                                            "url": "#",
+                                            "is_external": "",
+                                            "nofollow": "",
+                                            "custom_attributes": ""
+                                        },
+                                        "__globals__": {
+                                            "ekit_socialmedia_icon_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_socialmedia_icon_hover_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_hover_bg_color": "globals\/colors?id=secondary"
+                                        },
+                                        "_id": "22b0adb"
+                                    },
+                                    {
+                                        "ekit_socialmedia_icons": {
+                                            "value": "fab fa-linkedin-in",
+                                            "library": "fa-brands"
+                                        },
+                                        "ekit_socialmedia_label": "Linkedin",
+                                        "ekit_socialmedia_link": {
+                                            "url": "#",
+                                            "is_external": "",
+                                            "nofollow": "",
+                                            "custom_attributes": ""
+                                        },
+                                        "__globals__": {
+                                            "ekit_socialmedia_icon_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_socialmedia_icon_hover_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_hover_bg_color": "globals\/colors?id=secondary"
+                                        },
+                                        "_id": "abb1fd3"
+                                    },
+                                    {
+                                        "ekit_socialmedia_icons": {
+                                            "value": "fab fa-youtube",
+                                            "library": "fa-brands"
+                                        },
+                                        "ekit_socialmedia_label": "Youtube",
+                                        "ekit_socialmedia_link": {
+                                            "url": "#",
+                                            "is_external": "",
+                                            "nofollow": "",
+                                            "custom_attributes": ""
+                                        },
+                                        "__globals__": {
+                                            "ekit_socialmedia_icon_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_socialmedia_icon_hover_color": "globals\/colors?id=52bd1e9",
+                                            "ekit_socialmedia_icon_hover_bg_color": "globals\/colors?id=secondary"
+                                        },
+                                        "_id": "c707f69"
+                                    }
+                                ]
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-social-media",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ]
+}
